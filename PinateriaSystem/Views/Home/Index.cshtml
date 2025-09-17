@@ -1,0 +1,94 @@
+﻿@{
+    ViewData["Title"] = "Inicio - Piñateria Mechita";
+}
+
+<div class="text-center">
+    <div class="py-5 bg-light rounded-3">
+        <h1 class="display-4 text-danger">🎉 Bienvenido a Piñateria Mechita</h1>
+        <p class="lead">Sistema de gestión para tu negocio de piñatas y festejos</p>
+        <hr class="my-4">
+        <p>Gestiona clientes, productos y ventas de manera fácil y eficiente</p>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-4">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-header">
+                    <h5>👥 Clientes</h5>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Administra tu lista de clientes y sus datos de contacto</p>
+                    <a asp-controller="Clientes" asp-action="Index" class="btn btn-light">Gestionar Clientes</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-header">
+                    <h5>🎁 Productos</h5>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Controla tu inventario de piñatas y productos para fiestas</p>
+                    <a asp-controller="Productos" asp-action="Index" class="btn btn-light">Gestionar Productos</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-header">
+                    <h5>💰 Ventas</h5>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Registra y consulta las ventas realizadas con IGV automático</p>
+                    <a asp-controller="Ventas" asp-action="Index" class="btn btn-light">Gestionar Ventas</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-5">
+        <h3>📊 Resumen Rápido</h3>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h4>Total Clientes</h4>
+                    <h2 class="text-info">@(ViewBag.TotalClientes ?? 0)</h2>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h4>Total Productos</h4>
+                    <h2 class="text-info">@(ViewBag.TotalProductos ?? 0)</h2>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h4>Total Ventas</h4>
+                    <h2 class="text-info">@(ViewBag.TotalVentas ?? 0)</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .stat-card {
+        background: #f8f9fa;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+        .stat-card h4 {
+            color: #6c757d;
+            font-size: 1rem;
+        }
+
+        .stat-card h2 {
+            font-size: 2.5rem;
+            margin: 10px 0 0 0;
+        }
+</style>
