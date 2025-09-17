@@ -3,48 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\ventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\ventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\ventas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\ventas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\ventas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\ventas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\ventas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\ventas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\ventas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\ventas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\ventas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\ventas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\ventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\ventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\productos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\productos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\productos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\productos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\productos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\productos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\productos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\productos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|c:\\users\\usuario\\source\\repos\\pinateriasystem\\pinateriasystem\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A17ECB9-3823-407A-8E47-B50E08BEFBF4}|PinateriaSystem\\PinateriaSystem.csproj|solutionrelative:pinateriasystem\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -64,143 +60,130 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Clientes\\Index.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Clientes\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Clientes\\Index.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Clientes\\Index.cshtml",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAswGQAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Index.cshtml",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Ventas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Index.cshtml",
+              "RelativeToolTip": "PinateriaSystem\\Views\\Ventas\\Index.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowGUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T08:07:27.317Z",
+              "WhenOpened": "2025-09-17T09:32:56.587Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Create.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Ventas\\Create.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Create.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Ventas\\Create.cshtml",
-              "ViewState": "AgIAABwAAAAAAAAAAAAswEMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T08:05:36.698Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Delete.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Ventas\\Delete.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Delete.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Ventas\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T08:04:29.486Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Details.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Ventas\\Details.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Details.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Ventas\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T08:03:47.823Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Edit.cshtml",
               "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Ventas\\Edit.cshtml",
               "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Edit.cshtml",
               "RelativeToolTip": "PinateriaSystem\\Views\\Ventas\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAkwE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T08:02:57.3Z",
+              "WhenOpened": "2025-09-17T09:13:37.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Create.cshtml",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Ventas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Create.cshtml",
+              "RelativeToolTip": "PinateriaSystem\\Views\\Ventas\\Create.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAowE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T09:11:39.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Controllers\\VentasController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "PinateriaSystem\\Controllers\\VentasController.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAowM0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:07:28.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Models\\Venta.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Models\\Venta.cs",
+              "RelativeToolTip": "PinateriaSystem\\Models\\Venta.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T08:57:32.854Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Index.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Ventas\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Ventas\\Index.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Ventas\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T08:01:53.829Z",
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Models\\Producto.cs",
+              "RelativeToolTip": "PinateriaSystem\\Models\\Producto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T08:54:16.389Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Create.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Productos\\Create.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Create.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Productos\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T07:59:26.185Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Delete.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Productos\\Delete.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Delete.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Productos\\Delete.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAiwDIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T07:58:31.745Z",
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Models\\Cliente.cs",
+              "RelativeToolTip": "PinateriaSystem\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T08:49:46.692Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Details.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Productos\\Details.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Details.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Productos\\Details.cshtml",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAiwC0AAAAAAAAAAAAAAA==",
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "PinateriaSystem\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAIwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T08:45:12.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Clientes\\Create.cshtml",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Clientes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Clientes\\Create.cshtml",
+              "RelativeToolTip": "PinateriaSystem\\Views\\Clientes\\Create.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T07:57:31.896Z",
+              "WhenOpened": "2025-09-17T08:44:46.252Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Edit.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Productos\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Edit.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Productos\\Edit.cshtml",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T07:56:37.901Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Index.cshtml",
-              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Productos\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Productos\\Index.cshtml",
-              "RelativeToolTip": "PinateriaSystem\\Views\\Productos\\Index.cshtml",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "PinateriaSystem\\Views\\Clientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PinateriaSystem\\PinateriaSystem\\Views\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "PinateriaSystem\\Views\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBwAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-17T07:54:10.276Z",
+              "WhenOpened": "2025-09-17T08:07:27.317Z",
               "EditorCaption": ""
             }
           ]

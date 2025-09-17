@@ -13,38 +13,36 @@
                 </div>
                 <div class="card-body">
                     <form asp-action="Edit">
-                        @* Campo oculto para el ID *@
                         <input type="hidden" asp-for="VentaID" />
-
                         <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
 
                         <div class="mb-3">
-                            <label asp-for="ClienteID" class="form-label fw-bold"></label>
+                            <label asp-for="ClienteID" class="form-label fw-bold">Cliente</label>
                             <select asp-for="ClienteID" class="form-select" asp-items="ViewBag.ClienteID"></select>
                             <span asp-validation-for="ClienteID" class="text-danger"></span>
                         </div>
 
                         <div class="mb-3">
-                            <label asp-for="FechaVenta" class="form-label fw-bold"></label>
-                            <input asp-for="FechaVenta" class="form-control" type="datetime-local" />
+                            <label asp-for="FechaVenta" class="form-label fw-bold">Fecha de Venta</label>
+                            <input asp-for="FechaVenta" class="form-control" type="date" />
                             <span asp-validation-for="FechaVenta" class="text-danger"></span>
                         </div>
 
                         <div class="mb-3">
-                            <label asp-for="Subtotal" class="form-label fw-bold"></label>
-                            <input asp-for="Subtotal" class="form-control" />
+                            <label asp-for="Subtotal" class="form-label fw-bold">Subtotal (S/)</label>
+                            <input asp-for="Subtotal" class="form-control" id="Subtotal" />
                             <span asp-validation-for="Subtotal" class="text-danger"></span>
                         </div>
 
                         <div class="mb-3">
-                            <label asp-for="IGV" class="form-label fw-bold"></label>
-                            <input asp-for="IGV" class="form-control" />
+                            <label asp-for="IGV" class="form-label fw-bold">IGV (S/)</label>
+                            <input asp-for="IGV" class="form-control" id="IGV" readonly />
                             <span asp-validation-for="IGV" class="text-danger"></span>
                         </div>
 
                         <div class="mb-3">
-                            <label asp-for="Total" class="form-label fw-bold"></label>
-                            <input asp-for="Total" class="form-control" />
+                            <label asp-for="Total" class="form-label fw-bold">Total (S/)</label>
+                            <input asp-for="Total" class="form-control" id="Total" readonly />
                             <span asp-validation-for="Total" class="text-danger"></span>
                         </div>
 
@@ -67,4 +65,15 @@
     @{
         await Html.RenderPartialAsync("_ValidationScriptsPartial");
     }
+    <script>
+        // Calcular IGV y Total automáticamente en el front
+        document.getElementById("Subtotal").addEventListener("input", function () {
+            const subtotal = parseFloat(this.value) || 0;
+            const igv = subtotal * 0.18;
+            const total = subtotal + igv;
+
+            document.getElementById("IGV").value = igv.toFixed(2);
+            document.getElementById("Total").value = total.toFixed(2);
+        });
+    </script>
 }

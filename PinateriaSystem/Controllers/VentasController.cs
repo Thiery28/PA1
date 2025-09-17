@@ -21,8 +21,8 @@ namespace PinateriaSystem.Controllers
         // GET: Ventas
         public async Task<IActionResult> Index()
         {
-            var applicationDbContext = _context.Ventas.Include(v => v.Cliente);
-            return View(await applicationDbContext.ToListAsync());
+            var ventas = _context.Ventas.Include(v => v.Cliente);
+            return View(await ventas.ToListAsync());
         }
 
         // GET: Ventas/Details/5
@@ -47,24 +47,45 @@ namespace PinateriaSystem.Controllers
         // GET: Ventas/Create
         public IActionResult Create()
         {
-            ViewData["ClienteID"] = new SelectList(_context.Clientes, "ClienteID", "DNI");
+            // SelectList con Nombre (DNI)
+            var clientes = _context.Clientes
+                .Select(c => new
+                {
+                    ClienteID = c.ClienteID,
+                    Nombre = c.NombreCliente + " (" + c.DNI + ")"
+                })
+                .ToList();
+
+            ViewData["ClienteID"] = new SelectList(clientes, "ClienteID", "Nombre");
             return View();
         }
 
         // POST: Ventas/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("VentaID,ClienteID,FechaVenta,Subtotal,IGV,Total")] Venta venta)
         {
             if (ModelState.IsValid)
             {
+                // Calcular IGV y Total automáticamente
+                var igvRate = 0.18m;
+                venta.IGV = Math.Round(venta.Subtotal * igvRate, 2);
+                venta.Total = Math.Round(venta.Subtotal + venta.IGV, 2);
+
                 _context.Add(venta);
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
-            ViewData["ClienteID"] = new SelectList(_context.Clientes, "ClienteID", "DNI", venta.ClienteID);
+
+            var clientes = _context.Clientes
+                .Select(c => new
+                {
+                    ClienteID = c.ClienteID,
+                    Nombre = c.NombreCliente + " (" + c.DNI + ")"
+                })
+                .ToList();
+
+            ViewData["ClienteID"] = new SelectList(clientes, "ClienteID", "Nombre", venta.ClienteID);
             return View(venta);
         }
 
@@ -81,13 +102,20 @@ namespace PinateriaSystem.Controllers
             {
                 return NotFound();
             }
-            ViewData["ClienteID"] = new SelectList(_context.Clientes, "ClienteID", "DNI", venta.ClienteID);
+
+            var clientes = _context.Clientes
+                .Select(c => new
+                {
+                    ClienteID = c.ClienteID,
+                    Nombre = c.NombreCliente + " (" + c.DNI + ")"
+                })
+                .ToList();
+
+            ViewData["ClienteID"] = new SelectList(clientes, "ClienteID", "Nombre", venta.ClienteID);
             return View(venta);
         }
 
         // POST: Ventas/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("VentaID,ClienteID,FechaVenta,Subtotal,IGV,Total")] Venta venta)
@@ -101,6 +129,11 @@ namespace PinateriaSystem.Controllers
             {
                 try
                 {
+                    // Calcular IGV y Total automáticamente
+                    var igvRate = 0.18m;
+                    venta.IGV = Math.Round(venta.Subtotal * igvRate, 2);
+                    venta.Total = Math.Round(venta.Subtotal + venta.IGV, 2);
+
                     _context.Update(venta);
                     await _context.SaveChangesAsync();
                 }
@@ -117,7 +150,16 @@ namespace PinateriaSystem.Controllers
                 }
                 return RedirectToAction(nameof(Index));
             }
-            ViewData["ClienteID"] = new SelectList(_context.Clientes, "ClienteID", "DNI", venta.ClienteID);
+
+            var clientes = _context.Clientes
+                .Select(c => new
+                {
+                    ClienteID = c.ClienteID,
+                    Nombre = c.NombreCliente + " (" + c.DNI + ")"
+                })
+                .ToList();
+
+            ViewData["ClienteID"] = new SelectList(clientes, "ClienteID", "Nombre", venta.ClienteID);
             return View(venta);
         }
 

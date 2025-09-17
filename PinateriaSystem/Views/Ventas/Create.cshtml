@@ -29,19 +29,19 @@
 
                         <div class="mb-3">
                             <label asp-for="Subtotal" class="form-label fw-bold">Subtotal (S/)</label>
-                            <input asp-for="Subtotal" class="form-control" />
+                            <input asp-for="Subtotal" class="form-control" id="Subtotal" />
                             <span asp-validation-for="Subtotal" class="text-danger"></span>
                         </div>
 
                         <div class="mb-3">
                             <label asp-for="IGV" class="form-label fw-bold">IGV (S/)</label>
-                            <input asp-for="IGV" class="form-control" />
+                            <input asp-for="IGV" class="form-control" id="IGV" readonly />
                             <span asp-validation-for="IGV" class="text-danger"></span>
                         </div>
 
                         <div class="mb-3">
                             <label asp-for="Total" class="form-label fw-bold">Total (S/)</label>
-                            <input asp-for="Total" class="form-control" />
+                            <input asp-for="Total" class="form-control" id="Total" readonly />
                             <span asp-validation-for="Total" class="text-danger"></span>
                         </div>
 
@@ -64,4 +64,15 @@
     @{
         await Html.RenderPartialAsync("_ValidationScriptsPartial");
     }
+    <script>
+        // Calcular IGV y Total automáticamente en el front
+        document.getElementById("Subtotal").addEventListener("input", function () {
+            const subtotal = parseFloat(this.value) || 0;
+            const igv = subtotal * 0.18;
+            const total = subtotal + igv;
+
+            document.getElementById("IGV").value = igv.toFixed(2);
+            document.getElementById("Total").value = total.toFixed(2);
+        });
+    </script>
 }
