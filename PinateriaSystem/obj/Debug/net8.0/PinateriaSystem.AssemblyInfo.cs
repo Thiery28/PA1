@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PinateriaSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5429af51f77a6c419a760e1ade33ed8a584d5967")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f61c52d6292f08cdffcf5ff5eaa5b321537060ab")]
 [assembly: System.Reflection.AssemblyProductAttribute("PinateriaSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PinateriaSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

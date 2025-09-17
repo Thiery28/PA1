@@ -1,94 +1,214 @@
 ﻿@{
-    ViewData["Title"] = "Inicio - Piñateria Mechita";
+    ViewData["Title"] = "Inicio - Dashboard";
 }
 
-<div class="text-center">
-    <div class="py-5 bg-light rounded-3">
-        <h1 class="display-4 text-danger">🎉 Bienvenido a Piñateria Mechita</h1>
-        <p class="lead">Sistema de gestión para tu negocio de piñatas y festejos</p>
-        <hr class="my-4">
-        <p>Gestiona clientes, productos y ventas de manera fácil y eficiente</p>
-    </div>
-
-    <div class="row mt-5">
+<div class="container-fluid py-4">
+    <!-- FILA DE ESTADÍSTICAS -->
+    <div class="row g-4 mb-4">
         <div class="col-md-4">
-            <div class="card text-white bg-success mb-3">
-                <div class="card-header">
-                    <h5>👥 Clientes</h5>
-                </div>
+            <div class="card stat-card shadow-sm border-0 text-center">
                 <div class="card-body">
-                    <p class="card-text">Administra tu lista de clientes y sus datos de contacto</p>
-                    <a asp-controller="Clientes" asp-action="Index" class="btn btn-light">Gestionar Clientes</a>
+                    <i class="fas fa-users fa-2x text-primary mb-2"></i>
+                    <h6 class="text-muted">Clientes Registrados</h6>
+                    <h2 class="fw-bold">@ViewBag.TotalClientes</h2>
                 </div>
             </div>
         </div>
-
         <div class="col-md-4">
-            <div class="card text-white bg-primary mb-3">
-                <div class="card-header">
-                    <h5>🎁 Productos</h5>
-                </div>
+            <div class="card stat-card shadow-sm border-0 text-center">
                 <div class="card-body">
-                    <p class="card-text">Controla tu inventario de piñatas y productos para fiestas</p>
-                    <a asp-controller="Productos" asp-action="Index" class="btn btn-light">Gestionar Productos</a>
+                    <i class="fas fa-boxes fa-2x text-success mb-2"></i>
+                    <h6 class="text-muted">Productos Disponibles</h6>
+                    <h2 class="fw-bold">@ViewBag.TotalProductos</h2>
                 </div>
             </div>
         </div>
-
         <div class="col-md-4">
-            <div class="card text-white bg-warning mb-3">
-                <div class="card-header">
-                    <h5>💰 Ventas</h5>
-                </div>
+            <div class="card stat-card shadow-sm border-0 text-center">
                 <div class="card-body">
-                    <p class="card-text">Registra y consulta las ventas realizadas con IGV automático</p>
-                    <a asp-controller="Ventas" asp-action="Index" class="btn btn-light">Gestionar Ventas</a>
+                    <i class="fas fa-cash-register fa-2x text-warning mb-2"></i>
+                    <h6 class="text-muted">Ventas Realizadas</h6>
+                    <h2 class="fw-bold">@ViewBag.TotalVentas</h2>
                 </div>
             </div>
         </div>
     </div>
 
-    <div class="mt-5">
-        <h3>📊 Resumen Rápido</h3>
-        <div class="row">
-            <div class="col-md-4">
-                <div class="stat-card">
-                    <h4>Total Clientes</h4>
-                    <h2 class="text-info">@(ViewBag.TotalClientes ?? 0)</h2>
+    <!-- ACCESOS RÁPIDOS -->
+    <div class="row g-4 mb-4">
+        <div class="col-md-4">
+            <div class="card quick-card shadow-sm h-100 text-center">
+                <div class="card-body p-4">
+                    <i class="fas fa-user-plus fa-3x text-primary mb-3"></i>
+                    <h5 class="fw-bold">Nuevo Cliente</h5>
+                    <p class="text-muted">Agrega clientes y mantén tus registros actualizados</p>
+                    <a asp-controller="Clientes" asp-action="Create" class="btn btn-primary w-100">
+                        <i class="fas fa-plus me-2"></i>Registrar Cliente
+                    </a>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="stat-card">
-                    <h4>Total Productos</h4>
-                    <h2 class="text-info">@(ViewBag.TotalProductos ?? 0)</h2>
+        </div>
+        <div class="col-md-4">
+            <div class="card quick-card shadow-sm h-100 text-center">
+                <div class="card-body p-4">
+                    <i class="fas fa-box-open fa-3x text-success mb-3"></i>
+                    <h5 class="fw-bold">Nuevo Producto</h5>
+                    <p class="text-muted">Agrega artículos al inventario de manera sencilla</p>
+                    <a asp-controller="Productos" asp-action="Create" class="btn btn-success w-100">
+                        <i class="fas fa-plus me-2"></i>Registrar Producto
+                    </a>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="stat-card">
-                    <h4>Total Ventas</h4>
-                    <h2 class="text-info">@(ViewBag.TotalVentas ?? 0)</h2>
+        </div>
+        <div class="col-md-4">
+            <div class="card quick-card shadow-sm h-100 text-center">
+                <div class="card-body p-4">
+                    <i class="fas fa-shopping-cart fa-3x text-warning mb-3"></i>
+                    <h5 class="fw-bold">Nueva Venta</h5>
+                    <p class="text-muted">Registra operaciones con cálculo automático de IGV</p>
+                    <a asp-controller="Ventas" asp-action="Create" class="btn btn-warning w-100">
+                        <i class="fas fa-plus me-2"></i>Registrar Venta
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RESUMEN + TABLA -->
+    <div class="row g-4">
+        <!-- Gráfico de últimas ventas -->
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-header bg-white fw-bold">
+                    📊 Resumen de Últimas Ventas
+                </div>
+                <div class="card-body">
+                    <canvas id="ventasChart" height="120"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Últimas Ventas -->
+        <div class="col-lg-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-header bg-white fw-bold">
+                    🧾 Últimas Ventas
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-hover mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>#</th>
+                                <th>Cliente</th>
+                                <th>Monto</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (ViewBag.UltimasVentas != null && ViewBag.UltimasVentas.Count > 0)
+                            {
+                                int i = 1;
+                                foreach (var venta in ViewBag.UltimasVentas)
+                                {
+                                    <tr>
+                                        <td>@i</td>
+                                        <td>@venta.Cliente.NombreCliente</td>
+                                        <td>S/ @venta.Total</td>
+                                    </tr>
+                                    i++;
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="3" class="text-center">No hay ventas registradas</td>
+                                </tr>
+                            }
+                            <tr>
+                                <td colspan="3" class="text-center">
+                                    <a asp-controller="Ventas" asp-action="Index" class="small text-primary">Ver todas</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOP PRODUCTOS MÁS VENDIDOS -->
+    <div class="row g-4 mt-4">
+        <div class="col-12">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-white fw-bold">
+                    🏆 Productos Más Vendidos
+                </div>
+                <div class="card-body">
+                    @if (ViewBag.TopProductos != null && ViewBag.TopProductos.Count > 0)
+                    {
+                        <ul class="list-group list-group-flush">
+                            @foreach (var p in ViewBag.TopProductos)
+                            {
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    <span><i class="fas fa-gift text-danger me-2"></i>@p.NombreProducto</span>
+                                    <span class="badge bg-primary rounded-pill">@p.TotalVendido vendidos</span>
+                                </li>
+                            }
+                        </ul>
+                    }
+                    else
+                    {
+                        <p class="text-muted text-center mb-0">Aún no hay productos vendidos</p>
+                    }
                 </div>
             </div>
         </div>
     </div>
 </div>
 
+<!-- Estilos -->
 <style>
-    .stat-card {
-        background: #f8f9fa;
-        padding: 20px;
-        border-radius: 10px;
-        text-align: center;
-        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    .stat-card, .quick-card {
+        border-radius: 15px;
+        transition: all 0.3s ease;
     }
 
-        .stat-card h4 {
-            color: #6c757d;
-            font-size: 1rem;
+        .stat-card:hover, .quick-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
         }
 
-        .stat-card h2 {
-            font-size: 2.5rem;
-            margin: 10px 0 0 0;
-        }
+    .bg-gradient {
+        background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+    }
 </style>
+
+<!-- Script Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const ctx = document.getElementById('ventasChart');
+    if (ctx) {
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: [
+                    @Html.Raw(string.Join(",", ((IEnumerable<dynamic>)ViewBag.UltimasVentas ?? new List<dynamic>())
+                                                .Select(v => $"'{v.Cliente.NombreCliente}'")))
+                ],
+                datasets: [{
+                    label: 'Monto de Venta (S/)',
+                    data: [
+                        @string.Join(",", ((IEnumerable<dynamic>)ViewBag.UltimasVentas ?? new List<dynamic>())
+                                                        .Select(v => v.Total))
+                    ],
+                    backgroundColor: 'rgba(255,107,107,0.6)',
+                    borderColor: '#FF6B6B',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: { y: { beginAtZero: true } }
+            }
+        });
+    }
+</script>
